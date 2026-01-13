@@ -1,46 +1,46 @@
 # WAK Distribution 
 
-Official binary distribution repository for **WAK - Tempat Cerita Sederhana**.  
-This repository hosts the latest stable Android Package (APK) builds for public release.
+Repository distribusi biner resmi untuk **WAK - Tempat Cerita Sederhana**.  
+Repository ini digunakan khusus untuk menyimpan build stabil Android Package (APK) untuk rilis publik.
 
 ---
 
-##  About WAK
-WAK is a lightweight social media platform designed for simplicity. It focuses on sharing moments and connecting users through a clean, distraction-free environment.
+##  Tentang WAK
+WAK adalah platform media sosial ringan yang dirancang untuk kesederhanaan. Berfokus pada berbagi momen dan menghubungkan pengguna melalui lingkungan yang bersih dan bebas gangguan.
 
-### Key Features
-*   **Audio Postings:** Share your thoughts with 30-second high-quality audio clips.
-*   **Moment Sharing:** Upload and interact with photos effortlessly.
-*   **Native Performance:** Built for speed and efficiency with minimal memory footprint.
-
----
-
-##  Installation
-1.  Download the latest `.apk` from the [Releases](https://github.com/Rendzy55/wak-distribution/releases) section.
-2.  Open the downloaded file on your Android device.
-3.  If prompted, allow "Install from Unknown Sources" in your system settings.
-4.  Follow the on-screen instructions to complete the installation.
+### Fitur Utama
+*   **Postingan Audio:** Bagikan cerita Anda melalui klip audio berkualitas tinggi berdurasi 30 detik.
+*   **Berbagi Momen:** Unggah dan berinteraksi dengan foto secara instan.
+*   **Performa Ringan:** Dibuat untuk kecepatan dan efisiensi dengan penggunaan memori yang minimal.
 
 ---
 
-##  System Requirements
-To ensure the best experience, please verify your device compatibility:
+##  Cara Instalasi
+1.  Unduh file `.apk` terbaru melalui bagian [Releases](https://github.com/Rendzy55/wak-distribution/releases).
+2.  Buka file yang telah diunduh di perangkat Android Anda.
+3.  Jika muncul peringatan, izinkan "Instal dari Sumber Tidak Dikenal" pada pengaturan sistem.
+4.  Ikuti petunjuk di layar untuk menyelesaikan instalasi.
 
-| Component | Minimum Requirement |
+---
+
+## 🛠 Spesifikasi Minimum
+Pastikan perangkat Anda memenuhi syarat berikut untuk pengalaman terbaik:
+
+| Komponen | Persyaratan Minimum |
 | :--- | :--- |
-| **OS Version** | Android 7.0 (Nougat) up to Android 15 |
-| **Architecture** | ARM, ARM64, x86 |
-| **Disk Space** | ~100 MB available storage |
-| **Connectivity** | Active Internet connection required |
+| **Versi OS** | Android 7.0 (Nougat) hingga Android 15 |
+| **Arsitektur** | ARM, ARM64, x86 |
+| **Penyimpanan** | ~100 MB ruang kosong tersedia |
+| **Koneksi** | Diperlukan koneksi internet aktif |
 
 ---
 
-##  Release Notes
-Every release includes a detailed changelog in its respective tag. For older versions, please browse the [Release History](https://github.com/Rendzy55/wak-distribution/releases).
+##  Catatan Rilis
+Setiap rilis menyertakan log perubahan (changelog) detail pada masing-masing tag. Untuk melihat versi terdahulu, silakan cek [Riwayat Rilis](https://github.com/Rendzy55/wak-distribution/releases).
 
 ---
 
-## ⚖️ Legal
-By downloading and using this application, you agree to our Terms of Service and Privacy Policy. This repository only hosts compiled binaries; the source code is managed in a private development environment.
+## ⚖️ Aspek Hukum
+Dengan mengunduh dan menggunakan aplikasi ini, Anda menyetujui Ketentuan Layanan dan Kebijakan Privasi kami. Repository ini hanya menyimpan biner hasil kompilasi; kode sumber dikelola secara terpisah.
 
-© 2026 WAK ExploreByte ID. All rights reserved.
+© 2026 WAK ExploreByte ID. Hak Cipta Dilindungi Undang-Undang.
